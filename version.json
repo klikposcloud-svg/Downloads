@@ -1,17 +1,17 @@
 {
-  "version": "4.1.07",
+  "version": "4.0.08",
   "buildNumber": 142,
-  "releaseDate": "2026-11-30",
-  "title": "KlikPOS Business 4.1.07",
+  "releaseDate": "2026-12-01",
+  "title": "KlikPOS Business 4.0.08",
   "notes": [
     "Proveedores - Registrar facturas: dos buscadores en paralelo, general y exclusivo por SKU/código que acepta guiones, puntos, barras y cualquier símbolo.",
     "Proveedores: el alta y la edición de productos abren el mismo formulario completo del Inventario (foto, SKU, código EAN-13, categoría, costos, margen, PVP, mayorista, stock y exento de IVA).",
     "Protección de precio: si la factura trae un PVP más bajo que el registrado, se conserva el vigente y solo se aplica cuando el usuario lo autoriza; el kardex deja la nota."
   ],
-  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.07/Kliko_Desktop_Full_Setup.exe",
-  "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.06/Kliko_App_Mobile_v1.0.apk",
-  "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.06/Kliko_App_Mobile_v1.0.apk",
-  "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.06/Kliko_App_Mobile_v1.0.apk",
-  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.07",
+  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.08/Kliko_Desktop_Full_Setup.exe",
+  "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.08/Kliko_App_Mobile_v1.0.apk",
+  "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.08/Kliko_App_Mobile_v1.0.apk",
+  "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.08/Kliko_App_Mobile_v1.0.apk",
+  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.0.08",
   "mandatory": false
 }
