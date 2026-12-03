@@ -1,17 +1,20 @@
 {
-  "version": "4.0.11",
-  "buildNumber": 145,
+  "version": "4.0.12",
+  "buildNumber": 146,
   "releaseDate": "2026-12-02",
-  "title": "KlikPOS Business 4.0.11",
+  "title": "KlikPOS Business 4.0.12 — Refinamiento Fiscal SENIAT",
   "notes": [
-    "Fix Cobro Caja React #310: hooks reordenados en PosReceiptModal.tsx (Desktop y Móvil).",
-    "AMR 401: auto-registro de x-store-token ante 401 en owner-client.ts y store-inbox-client.ts.",
-    "Firestore AutoSync: intervalo 60 min + filtro incremental updatedAt (Desktop y Móvil)."
+    "Libro de Ventas SENIAT: 17 columnas reglamentarias, filas RZ diarias, tipos 01/02/03/RZ, rango Desde-Hasta, N° Reporte Z, IVA retenido y alícuotas 16%/8%.",
+    "Libro de Compras: fecha del comprobante de retención, IVA retenido a terceros, IGTF separado, control real o S/N y fechas DD/MM/AAAA.",
+    "Reporte Z: correlativo diario persistente, serial de máquina homologada, logo MH, rango de documentos y comando nativo para impresoras fiscales.",
+    "Separación Corte X / Reporte Z: el arqueo de turno queda como control interno sin validez tributaria; el Z es una acción fiscal explícita.",
+    "Totales fiscales en Bs. a tasa BCV de cada operación (sin fallback 916,65); USD solo auxiliar. Ticket de venta con cuadre Exento + Base + IVA en Bs. y USD.",
+    "Imprimir Libro Fiscal abre la hoja tabular A4/Carta apaisada, no el Corte X; CSV oficial con BOM y punto y coma."
   ],
-  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.11/KlikPOS-Enterprise-Setup-v4.0.11.exe",
-  "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.11/Kliko_App_Mobile_v1.0.apk",
-  "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.11/Kliko_App_Mobile_v1.0.apk",
-  "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.11/Kliko_App_Mobile_v1.0.apk",
-  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.0.11",
+  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.12/KlikPOS-Enterprise-Setup-v4.0.12.exe",
+  "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.12/Kliko_App_Mobile_v1.0.apk",
+  "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.12/Kliko_App_Mobile_v1.0.apk",
+  "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.12/Kliko_App_Mobile_v1.0.apk",
+  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.0.12",
   "mandatory": false
 }
