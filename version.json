@@ -1,17 +1,17 @@
 {
-  "version": "4.0.10",
-  "buildNumber": 144,
+  "version": "4.0.11",
+  "buildNumber": 145,
   "releaseDate": "2026-12-02",
-  "title": "KlikPOS Business 4.0.10",
+  "title": "KlikPOS Business 4.0.11",
   "notes": [
-    "Licenciamiento PRO: eliminacion definitiva del limite de 100 productos cuando existe una licencia comercial/PRO activa (pro_6m, pro_12m, p6m, cloud) sobre estado cacheado o AMR.",
-    "SENIAT Libro de Ventas y Ventas de Caja: separacion estricta entre Nro. Ticket interno y Nro. Factura / Nro. Control fiscales, con filtro Solo Facturas SENIAT y nueva vista de Facturas Emitidas.",
-    "Impuestos y Bases Imponibles: calculo exacto al centimo en desglose IVA 16%, exentos, Forma Libre y totales de los Libros de Ventas y Compras SENIAT."
+    "Fix Cobro Caja React #310: hooks reordenados en PosReceiptModal.tsx (Desktop y Móvil).",
+    "AMR 401: auto-registro de x-store-token ante 401 en owner-client.ts y store-inbox-client.ts.",
+    "Firestore AutoSync: intervalo 60 min + filtro incremental updatedAt (Desktop y Móvil)."
   ],
-  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.10/KlikPOS-Enterprise-Setup-v4.0.10.exe",
-  "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.10/Kliko_App_Mobile_v1.0.apk",
-  "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.10/Kliko_App_Mobile_v1.0.apk",
-  "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.10/Kliko_App_Mobile_v1.0.apk",
-  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.0.10",
+  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.11/KlikPOS-Enterprise-Setup-v4.0.11.exe",
+  "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.11/Kliko_App_Mobile_v1.0.apk",
+  "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.11/Kliko_App_Mobile_v1.0.apk",
+  "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.11/Kliko_App_Mobile_v1.0.apk",
+  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.0.11",
   "mandatory": false
 }
