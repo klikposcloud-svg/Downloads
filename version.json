@@ -1,20 +1,20 @@
 {
-  "version": "4.0.12",
-  "buildNumber": 146,
-  "releaseDate": "2026-12-02",
-  "title": "KlikPOS Business 4.0.12 — Refinamiento Fiscal SENIAT",
+  "version": "4.0.13",
+  "buildNumber": 147,
+  "releaseDate": "2026-12-03",
+  "title": "KlikPOS Business 4.0.13 — Plan Lite y límites Free/PRO",
   "notes": [
-    "Libro de Ventas SENIAT: 17 columnas reglamentarias, filas RZ diarias, tipos 01/02/03/RZ, rango Desde-Hasta, N° Reporte Z, IVA retenido y alícuotas 16%/8%.",
-    "Libro de Compras: fecha del comprobante de retención, IVA retenido a terceros, IGTF separado, control real o S/N y fechas DD/MM/AAAA.",
-    "Reporte Z: correlativo diario persistente, serial de máquina homologada, logo MH, rango de documentos y comando nativo para impresoras fiscales.",
-    "Separación Corte X / Reporte Z: el arqueo de turno queda como control interno sin validez tributaria; el Z es una acción fiscal explícita.",
-    "Totales fiscales en Bs. a tasa BCV de cada operación (sin fallback 916,65); USD solo auxiliar. Ticket de venta con cuadre Exento + Base + IVA en Bs. y USD.",
-    "Imprimir Libro Fiscal abre la hoja tabular A4/Carta apaisada, no el Corte X; CSV oficial con BOM y punto y coma."
+    "Precio anual con 2 meses gratis: Lite $90/año (ahorro $18) y PRO $250/año (ahorro $50).",
+    "Nuevo plan Lite $9/mes: 300 productos, 30 catálogo web, 50 fiados, 2 usuarios y 1 móvil satélite incluido.",
+    "Free: 100 productos, 10 catálogo, 20 fiados y pestañas avanzadas bloqueadas.",
+    "PRO: capacidad ilimitada, fisco SENIAT, nube, móvil completo, auditoría y revisión de precios.",
+    "Inventario: Auditoría/Reportes/Revisión de precios con candado PRO y modal básico para Free.",
+    "Incluye la corrección de impresión de v4.0.12 (tickets, reportes, créditos, etiquetas y Forma Libre)."
   ],
-  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.12/KlikPOS-Enterprise-Setup-v4.0.12.exe",
-  "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.12/Kliko_App_Mobile_v1.0.apk",
-  "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.12/Kliko_App_Mobile_v1.0.apk",
-  "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.12/Kliko_App_Mobile_v1.0.apk",
-  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.0.12",
+  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.13/KlikPOS-Enterprise-Setup-v4.0.13.exe",
+  "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.13/Kliko_App_Mobile_v1.0.apk",
+  "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.13/Kliko_App_Mobile_v1.0.apk",
+  "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.13/Kliko_App_Mobile_v1.0.apk",
+  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.0.13",
   "mandatory": false
 }
