@@ -1,18 +1,17 @@
 {
-  "version": "4.0.09",
-  "buildNumber": 143,
+  "version": "4.0.10",
+  "buildNumber": 144,
   "releaseDate": "2026-12-02",
-  "title": "KlikPOS Business 4.0.09",
+  "title": "KlikPOS Business 4.0.10",
   "notes": [
-    "Facturación retroactiva y Forma Libre: permite elegir fecha de emisión anterior con consulta automática de tasa BCV histórica o tasa manual, aplicada solo a esa factura y al Libro de Ventas SENIAT.",
-    "Forma Libre SENIAT: corregida la vista previa en blanco de la hoja de prueba de calibración y la impresión mediante iframe aislado.",
-    "Caja POS (Modo Admin): edición de precio en vivo por ítem con toggle $/Bs., alerta de margen bajo costo y autorización por PIN de Administrador.",
-    "Identificación de versión en accesos directos del instalador Windows y manifiestos."
+    "Licenciamiento PRO: eliminacion definitiva del limite de 100 productos cuando existe una licencia comercial/PRO activa (pro_6m, pro_12m, p6m, cloud) sobre estado cacheado o AMR.",
+    "SENIAT Libro de Ventas y Ventas de Caja: separacion estricta entre Nro. Ticket interno y Nro. Factura / Nro. Control fiscales, con filtro Solo Facturas SENIAT y nueva vista de Facturas Emitidas.",
+    "Impuestos y Bases Imponibles: calculo exacto al centimo en desglose IVA 16%, exentos, Forma Libre y totales de los Libros de Ventas y Compras SENIAT."
   ],
-  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.09/KlikPOS-Enterprise-Setup-v4.0.09.exe",
-  "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.09/Kliko_App_Mobile_v1.0.apk",
-  "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.09/Kliko_App_Mobile_v1.0.apk",
-  "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.09/Kliko_App_Mobile_v1.0.apk",
-  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.0.09",
+  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.10/KlikPOS-Enterprise-Setup-v4.0.10.exe",
+  "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.10/Kliko_App_Mobile_v1.0.apk",
+  "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.10/Kliko_App_Mobile_v1.0.apk",
+  "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.10/Kliko_App_Mobile_v1.0.apk",
+  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.0.10",
   "mandatory": false
 }
