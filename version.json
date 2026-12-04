@@ -1,23 +1,20 @@
 {
-  "version": "4.0.14",
-  "buildNumber": 148,
-  "releaseDate": "2026-12-03",
-  "title": "KlikPOS Business 4.0.14 — Precio Fundador y Canje",
+  "version": "4.1.02",
+  "buildNumber": 150,
+  "releaseDate": "2026-12-04",
+  "title": "KlikPOS Business 4.1.02 — licencia PRO desbloqueada y funciones Elite restauradas",
   "notes": [
-    "Impresión POS 58 mm corregida: página ajustada al alto real del ticket, sin blancos de 10 cm.",
-    "Nuevo interruptor Avatar ON/OFF en Configuración → Asistente Kliko (solo administrador).",
-    "Precio Fundador: Lite $50/año (lista $90) y PRO $100/año (lista $250), con pago 50/50.",
-    "Canje anti-fricción: si pagaste otra app en los últimos 90 días, PRO anual en $50 ($25 + $25).",
-    "Precio anual con 2 meses gratis como referencia de lista: Lite $90 y PRO $250.",
-    "Nuevo plan Lite $9/mes: 300 productos, 30 catálogo web, 50 fiados, 2 usuarios y 1 móvil satélite incluido.",
-    "Free: 100 productos, 10 catálogo, 20 fiados y pestañas avanzadas bloqueadas.",
-    "PRO: capacidad ilimitada, fisco SENIAT, nube, móvil completo, auditoría y revisión de precios.",
-    "Inventario: Auditoría/Reportes/Revisión de precios con candado PRO y modal básico para Free."
+    "Corrección: una marca vieja de «modo Free» guardada en el equipo ya no bloquea Finanzas & P&L ni las demás funciones del plan pagado.",
+    "El sistema limpia automáticamente las marcas negativas antiguas de funciones y respeta la licencia PRO/Elite activa.",
+    "Lectura de licencia unificada: se consideran todas las claves, se descartan las vencidas y gana el plan de mayor rango.",
+    "Badges del menú: corona y PRO en una sola píldora, visibles también en la fila activa.",
+    "Migración de facturas con renglones completos, PIN de corrección e impresión en Forma Libre.",
+    "Asistente IA en bolívares y dólares, con respuestas más rápidas."
   ],
-  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.14/KlikPOS-Enterprise-Setup-v4.0.14.exe",
-  "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.14/Kliko_App_Mobile_v1.0.apk",
-  "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.14/Kliko_App_Mobile_v1.0.apk",
-  "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.0.14/Kliko_App_Mobile_v1.0.apk",
-  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.0.14",
+  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.02/KlikPOS-Enterprise-Setup-v4.1.02.exe",
+  "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.02/Kliko_App_Mobile_v1.0.apk",
+  "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.02/Kliko_App_Mobile_v1.0.apk",
+  "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.02/Kliko_App_Mobile_v1.0.apk",
+  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.02",
   "mandatory": false
 }
