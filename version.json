@@ -1,20 +1,18 @@
 {
-  "version": "4.1.02",
-  "buildNumber": 150,
+  "version": "4.1.04",
+  "buildNumber": 152,
   "releaseDate": "2026-12-04",
-  "title": "KlikPOS Business 4.1.02 — licencia PRO desbloqueada y funciones Elite restauradas",
+  "title": "KlikPOS Business 4.1.04 — borrado de proveedores con facturas anuladas",
   "notes": [
-    "Corrección: una marca vieja de «modo Free» guardada en el equipo ya no bloquea Finanzas & P&L ni las demás funciones del plan pagado.",
-    "El sistema limpia automáticamente las marcas negativas antiguas de funciones y respeta la licencia PRO/Elite activa.",
-    "Lectura de licencia unificada: se consideran todas las claves, se descartan las vencidas y gana el plan de mayor rango.",
-    "Badges del menú: corona y PRO en una sola píldora, visibles también en la fila activa.",
-    "Migración de facturas con renglones completos, PIN de corrección e impresión en Forma Libre.",
-    "Asistente IA en bolívares y dólares, con respuestas más rápidas."
+    "Un proveedor ya se puede eliminar cuando todas sus facturas están anuladas: las anuladas no bloquean el borrado.",
+    "El mensaje ahora indica cuántas facturas siguen vigentes y qué hacer antes de borrar el proveedor.",
+    "Anular factura se mantiene: la factura se conserva para auditoría y sale de cuentas por pagar y del Libro de Compras.",
+    "Edición de facturas de proveedor sin el error de React de la versión anterior."
   ],
-  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.02/KlikPOS-Enterprise-Setup-v4.1.02.exe",
-  "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.02/Kliko_App_Mobile_v1.0.apk",
-  "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.02/Kliko_App_Mobile_v1.0.apk",
-  "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.02/Kliko_App_Mobile_v1.0.apk",
-  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.02",
+  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.04/KlikPOS-Enterprise-Setup-v4.1.04.exe",
+  "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.04/Kliko_App_Mobile_v1.0.apk",
+  "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.04/Kliko_App_Mobile_v1.0.apk",
+  "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.04/Kliko_App_Mobile_v1.0.apk",
+  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.04",
   "mandatory": false
 }
