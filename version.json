@@ -1,18 +1,22 @@
 {
-  "version": "4.1.04",
-  "buildNumber": 152,
-  "releaseDate": "2026-12-04",
-  "title": "KlikPOS Business 4.1.04 — borrado de proveedores con facturas anuladas",
+  "version": "4.1.07",
+  "buildNumber": 166,
+  "releaseDate": "2026-12-06",
+  "title": "KlikPOS Business 4.1.07 — Actualizador conectado, cierre automático, clean multi-vista y modo dev protegido",
   "notes": [
-    "Un proveedor ya se puede eliminar cuando todas sus facturas están anuladas: las anuladas no bloquean el borrado.",
-    "El mensaje ahora indica cuántas facturas siguen vigentes y qué hacer antes de borrar el proveedor.",
-    "Anular factura se mantiene: la factura se conserva para auditoría y sale de cuentas por pagar y del Libro de Compras.",
-    "Edición de facturas de proveedor sin el error de React de la versión anterior."
+    "Actualizador y notificaciones automáticas conectados al canal oficial de descargas y GitHub Releases, con soporte de descarga 1 clic.",
+    "Instalador reforzado: cierra automáticamente procesos activos de Node.js, KlikPOS y la ventana de la app antes de actualizar sin usar el Administrador de Tareas.",
+    "Modo Clean con 5 estilos de tarjeta configurables (Clean, Cuadrado, Lista, Táctil y Gourmet), badge de cantidad en carrito y toggles independientes de SKU / código de barras.",
+    "Configuración y POS con control independiente para mostrar SKU, código de barras o ambos en tarjetas.",
+    "Calculadora multi-tasa flotante, más amplia, arrastrable sin difuminar el fondo y con memoria de posición.",
+    "Unificación del motor de IVA (desglose-iva.ts) en compras, cortes y libros SENIAT, y checksum SHA-256 real en Cloud Backup.",
+    "Protección de Modo Desarrollador en producción bloqueada por defecto con desbloqueo temporal por contraseña (Ctrl+Alt+Shift+D) y sin source maps.",
+    "Tooltip explicativo de Exposición Cambiaria en Finanzas y planes editables desde el panel administrativo."
   ],
-  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.04/KlikPOS-Enterprise-Setup-v4.1.04.exe",
-  "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.04/Kliko_App_Mobile_v1.0.apk",
-  "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.04/Kliko_App_Mobile_v1.0.apk",
-  "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.04/Kliko_App_Mobile_v1.0.apk",
-  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.04",
+  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.07/KlikPOS-Enterprise-Setup-v4.1.07.exe",
+  "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.07/Kliko_App_Mobile_v1.0.apk",
+  "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.07/Kliko_App_Mobile_v1.0.apk",
+  "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.07/Kliko_App_Mobile_v1.0.apk",
+  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.07",
   "mandatory": false
 }
