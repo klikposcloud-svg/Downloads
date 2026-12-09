@@ -1,21 +1,20 @@
 {
-  "version": "4.1.08",
-  "buildNumber": 167,
-  "releaseDate": "2026-12-07",
-  "title": "KlikPOS Business 4.1.08 — Productos digitales y licencias, Factura Normal, desglose IVA, tiendas web y blindaje HWID",
+  "version": "4.1.10",
+  "buildNumber": 169,
+  "releaseDate": "2026-12-08",
+  "title": "KlikPOS Business 4.1.10 — Comprobantes profesionales, QR con marca K y sonidos configurables",
   "notes": [
-    "Productos digitales y bóveda de licencias FIFO: soporte para assets ilimitados (∞ Digital) y claves únicas con entrega automática en ticket, Factura Normal y WhatsApp.",
-    "Conversión de Ticket a Factura Normal (correlativo FAC-000001 independiente de Forma Libre) desde el recibo post-cobro e historial de ventas.",
-    "Opción en Forma Libre SENIAT para imprimir el código SKU del producto y rescate automático para ventas previas.",
-    "Desglose de IVA en vivo (Exento, Base Imponible 16% e IVA 16%) en el carrito del POS y sincronización unificada de tasa BCV entre cabecera y caja.",
-    "Selector visual de diseños para Mi Catálogo Web (Clásico, Marketplace Pro Ropa/Servicios/Varios y Bodega Express) con tasa BCV y soporte para productos digitales.",
-    "Mejoras POS y UI: teclado directo en modo Código, Carrito Ampliado (Ampliar), calculadora de 2 columnas (880px), fondo gris suave por defecto, tarjetas POS uniformes, Notas Internas en cabecera y carga local de logos.",
-    "Blindaje de HWID independiente de resolución o escalado de pantalla para evitar bloqueos falsos de prueba al ajustar el monitor."
+    "Comprobantes rediseñados: modal a dos columnas con altura fija, impresora y ticket completo; ya no salta al cambiar formato, rollo o tamaño de QR.",
+    "Modo oscuro coherente con el resto de la interfaz y papel térmico siempre blanco, con contraste AA en botones, pestañas y etiquetas.",
+    "QR del ticket dinámico con la K de KlikPOS al centro, igual que el QR de vitrina y WhatsApp.",
+    "Un solo sonido al agregar productos y nueva sección Sonidos de la Terminal en Marca y Tema: interruptor general, volumen, pruebas y dos variantes de sonido.",
+    "Forma Libre: vista previa real de la hoja fiscal preimpresa sin consumir número de factura ni de control.",
+    "Acciones del comprobante ordenadas (WhatsApp, Forma Libre, Pasar a Factura, Ver SENIAT/Mixto e Imprimir al fondo) y cierre solo con X o Esc."
   ],
-  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/KlikPOS-Enterprise-Setup-v4.1.08.exe",
-  "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.04/Kliko_App_Mobile_v1.0.apk",
-  "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.04/Kliko_App_Mobile_v1.0.apk",
-  "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.04/Kliko_App_Mobile_v1.0.apk",
-  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.08",
+  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.10/KlikPOS-Enterprise-Setup-v4.1.10.exe",
+  "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
+  "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
+  "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
+  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.10",
   "mandatory": false
 }
