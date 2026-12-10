@@ -1,20 +1,20 @@
 {
-  "version": "4.1.11",
-  "buildNumber": 170,
-  "releaseDate": "2026-12-09",
-  "title": "KlikPOS Business 4.1.11 - Modo Oscuro Escenario B, cobro sin scroll y rendimiento",
+  "version": "4.1.12",
+  "buildNumber": 171,
+  "releaseDate": "2026-12-10",
+  "title": "KlikPOS Business 4.1.12 - Tasa BCV estricta del dia, tickets P.Unit y mejoras POS",
   "notes": [
-    "Nuevo Modo Oscuro Escenario B, independiente del modo claro y esmerilado; papel termico siempre blanco.",
-    "Ventana de cobro sin scroll a dos columnas con botones Exacto y Limpiar y uso rapido por teclado.",
-    "Tasa BCV del encabezado como referencia unica; redondeo solo en el total final segun configuracion (0, 5 o 10 Bs.).",
-    "Calculadora Multi-Tasa, Cierre de Caja y Planes rediseñados sin emojis, con iconos Lucide.",
-    "Teclas de funcion del menu lateral activas y Centro de Ayuda con navegacion a modulos.",
-    "Mayor rapidez: modales bajo demanda y menos re-renderizados."
+    "Tasa BCV sin respaldo fijo 916.65: si no hay tasa en vivo ni manual del dia, solicita ingreso obligatorio y bloquea el cobro hasta fijar la tasa.",
+    "Correccion del boton Actualizar tasa BCV en vivo (sin cache viejo y con reporte real offline/online) e hidratacion del header sin congelamiento.",
+    "Calculo exacto en carrito y cobro con decimales estrictos (sin redondeo prematuro por linea ni desfases de 0.01 USD) y precio unitario (P. UNIT) en todos los tickets y PDFs.",
+    "Encuadre inteligente y centrado en las tarjetas del POS sin recortes de imagen y con integracion limpia de fondos.",
+    "Formulario de Productos con Nombre destacado en primer lugar y aviso automatico con cambio a 'Precio y stock' si falta el precio al guardar.",
+    "Calculadora Multi-Tasa con soporte directo de teclado fisico (0-9, operadores, Enter/=, Backspace, Supr/C) al abrirse."
   ],
-  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.11/KlikPOS-Enterprise-Setup-v4.1.11.exe",
+  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.12/KlikPOS-Enterprise-Setup-v4.1.12.exe",
   "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
-  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.11",
+  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.12",
   "mandatory": false
 }
