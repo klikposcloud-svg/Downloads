@@ -1,20 +1,20 @@
 {
-  "version": "4.1.10",
-  "buildNumber": 169,
-  "releaseDate": "2026-12-08",
-  "title": "KlikPOS Business 4.1.10 — Comprobantes profesionales, QR con marca K y sonidos configurables",
+  "version": "4.1.11",
+  "buildNumber": 170,
+  "releaseDate": "2026-12-09",
+  "title": "KlikPOS Business 4.1.11 - Modo Oscuro Escenario B, cobro sin scroll y rendimiento",
   "notes": [
-    "Comprobantes rediseñados: modal a dos columnas con altura fija, impresora y ticket completo; ya no salta al cambiar formato, rollo o tamaño de QR.",
-    "Modo oscuro coherente con el resto de la interfaz y papel térmico siempre blanco, con contraste AA en botones, pestañas y etiquetas.",
-    "QR del ticket dinámico con la K de KlikPOS al centro, igual que el QR de vitrina y WhatsApp.",
-    "Un solo sonido al agregar productos y nueva sección Sonidos de la Terminal en Marca y Tema: interruptor general, volumen, pruebas y dos variantes de sonido.",
-    "Forma Libre: vista previa real de la hoja fiscal preimpresa sin consumir número de factura ni de control.",
-    "Acciones del comprobante ordenadas (WhatsApp, Forma Libre, Pasar a Factura, Ver SENIAT/Mixto e Imprimir al fondo) y cierre solo con X o Esc."
+    "Nuevo Modo Oscuro Escenario B, independiente del modo claro y esmerilado; papel termico siempre blanco.",
+    "Ventana de cobro sin scroll a dos columnas con botones Exacto y Limpiar y uso rapido por teclado.",
+    "Tasa BCV del encabezado como referencia unica; redondeo solo en el total final segun configuracion (0, 5 o 10 Bs.).",
+    "Calculadora Multi-Tasa, Cierre de Caja y Planes rediseñados sin emojis, con iconos Lucide.",
+    "Teclas de funcion del menu lateral activas y Centro de Ayuda con navegacion a modulos.",
+    "Mayor rapidez: modales bajo demanda y menos re-renderizados."
   ],
-  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.10/KlikPOS-Enterprise-Setup-v4.1.10.exe",
+  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.11/KlikPOS-Enterprise-Setup-v4.1.11.exe",
   "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
-  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.10",
+  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.11",
   "mandatory": false
 }
