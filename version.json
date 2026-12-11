@@ -1,20 +1,20 @@
 {
-  "version": "4.1.12",
-  "buildNumber": 171,
-  "releaseDate": "2026-12-10",
-  "title": "KlikPOS Business 4.1.12 - Tasa BCV estricta del dia, tickets P.Unit y mejoras POS",
+  "version": "4.1.13",
+  "buildNumber": 172,
+  "releaseDate": "2026-12-11",
+  "title": "KlikPOS Business 4.1.13 - Factura SENIAT 80mm/58mm, QR WhatsApp y Omnicanalidad",
   "notes": [
-    "Tasa BCV sin respaldo fijo 916.65: si no hay tasa en vivo ni manual del dia, solicita ingreso obligatorio y bloquea el cobro hasta fijar la tasa.",
-    "Correccion del boton Actualizar tasa BCV en vivo (sin cache viejo y con reporte real offline/online) e hidratacion del header sin congelamiento.",
-    "Calculo exacto en carrito y cobro con decimales estrictos (sin redondeo prematuro por linea ni desfases de 0.01 USD) y precio unitario (P. UNIT) en todos los tickets y PDFs.",
-    "Encuadre inteligente y centrado en las tarjetas del POS sin recortes de imagen y con integracion limpia de fondos.",
-    "Formulario de Productos con Nombre destacado en primer lugar y aviso automatico con cambio a 'Precio y stock' si falta el precio al guardar.",
-    "Calculadora Multi-Tasa con soporte directo de teclado fisico (0-9, operadores, Enter/=, Backspace, Supr/C) al abrirse."
+    "Conversion de Ticket a Factura con selector completo de estilos: Ticket SENIAT 80mm, Ticket SENIAT 58mm, Carta PDF y Forma Libre Preimpresa.",
+    "Modal Comprobante de Venta ampliado y reorganizado en 2 columnas con tarjetas contrastadas (Desglose Fiscal Oficial en Bs. y Equivalente Auxiliar en USD).",
+    "Modal de vinculacion QR de WhatsApp Business corregido con deteccion automatica de conexion y mejor manejo de tokens/limites de registro.",
+    "Envio directo de comprobantes y facturas por WhatsApp Gateway desde Caja y Ventas (con respaldo wa.me).",
+    "Actualizaciones automaticas por WhatsApp en Pedidos Web, Delivery y cobranza/recibos de Creditos.",
+    "Alertas automaticas de pedidos web al dueno por WhatsApp, plantillas rapidas, buscador de precios/stock en chat y Asistente de Catalogo."
   ],
-  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.12/KlikPOS-Enterprise-Setup-v4.1.12.exe",
+  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.13/KlikPOS-Enterprise-Setup-v4.1.13.exe",
   "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
-  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.12",
+  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.13",
   "mandatory": false
 }
