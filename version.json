@@ -1,21 +1,21 @@
 {
-  "version": "4.1.15",
-  "buildNumber": 174,
-  "releaseDate": "2026-12-12",
-  "title": "KlikPOS Business 4.1.15 - Licencias Estables, Auto-Provision y WhatsApp CRM",
+  "version": "4.1.16",
+  "buildNumber": 175,
+  "releaseDate": "2026-12-13",
+  "title": "KlikPOS Business 4.1.16 - Impresora Fiscal Configurable y Factura Digital",
   "notes": [
-    "Licencias: el ID de terminal ya no cambia cuando Windows, Edge o el driver de video se actualizan. La licencia se mantiene tras actualizar, reinstalar o formatear.",
-    "Auto-provision: si el AMR confirma la licencia activa, la terminal la recupera sola al primer arranque con internet.",
-    "Seguridad: el token del bot de alertas ya no viaja dentro del cliente; las notificaciones pasan por un endpoint del servidor.",
-    "WhatsApp CRM PRO: bandeja de conversaciones con chat integrado en el header y acceso rapido.",
-    "Pagos pendientes: contraste corregido en el panel de cobros por verificar.",
-    "Asistente Kliko: ya no interrumpe ni responde cuando el texto no es una pregunta.",
-    "Se mantiene todo lo de 4.1.14: calculo exacto de margenes, factura SENIAT 80mm/58mm/Carta PDF/Forma Libre, QR WhatsApp y omnicanalidad."
+    "Impresora fiscal configurable: modelo, puerto, baudios y comandos Z/X desde Ajustes. Se elimino el handshake simulado y la prueba ahora verifica el endpoint real.",
+    "Se agregaron Aclas y PNP a los modelos compatibles: HKA, Bixolon, Bematech, Aclas, PNP, Hasar, GuruSoft, Megasoft y generica.",
+    "Factura digital: editor de diseno con logo, colores, margenes, bloques opcionales, QR y vista previa en formato oficial. El nucleo legal (N de control, totales y pie de imprenta) queda bloqueado por normativa.",
+    "Escaneo IA de facturas de compra: respeta la moneda de la factura y la tasa del proveedor, recalcula el PVP con margen real y ya no repite el escaneo al reabrir la pantalla.",
+    "Recuperacion de foto de factura en el movil limitada a 10 minutos para evitar escaneos duplicados.",
+    "Balanza digital: verificacion de protocolos Torrey, CAS, Toledo, Systel y generico; simulacion y conexion Web Serial listas para probar con el equipo fisico.",
+    "Se mantiene todo lo de 4.1.15: licencias estables, auto-provision, WhatsApp CRM, pagos pendientes y asistente Kliko."
   ],
-  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.15/KlikPOS-Enterprise-Setup-v4.1.15.exe",
+  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.16/KlikPOS-Enterprise-Setup-v4.1.16.exe",
   "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
-  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.15",
+  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.16",
   "mandatory": false
 }
