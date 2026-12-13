@@ -1,18 +1,21 @@
 {
-  "version": "4.1.14",
-  "buildNumber": 173,
-  "releaseDate": "2026-12-11",
-  "title": "KlikPOS Business 4.1.14 - Calculo exacto de Margenes, Precios y Auditoria Anti-Regresion",
+  "version": "4.1.15",
+  "buildNumber": 174,
+  "releaseDate": "2026-12-12",
+  "title": "KlikPOS Business 4.1.15 - Licencias Estables, Auto-Provision y WhatsApp CRM",
   "notes": [
-    "Calculadora de Costos y Margen: corregido boton de porcentaje y validacion cuando falta costo o el margen supera 99,99 %, evitando precios fijos sin recalcular.",
-    "Modal Editar Producto unificado con ProductCostCalculator: eliminado bug de teclado en 'Otro %', inicializacion automatica de margen previo y sincronizacion con Precio Fijo en Bolivares.",
-    "Escaner IA de Facturas unificado con margen real sobre venta (30 % Gross Margin) y proteccion en carrito al combinar Precio Fijo Bs. con venta al mayor.",
-    "Incluye Factura SENIAT 80mm/58mm/Carta PDF/Forma Libre, modal de comprobante contrastado, vinculacion QR WhatsApp Business y omnicanalidad."
+    "Licencias: el ID de terminal ya no cambia cuando Windows, Edge o el driver de video se actualizan. La licencia se mantiene tras actualizar, reinstalar o formatear.",
+    "Auto-provision: si el AMR confirma la licencia activa, la terminal la recupera sola al primer arranque con internet.",
+    "Seguridad: el token del bot de alertas ya no viaja dentro del cliente; las notificaciones pasan por un endpoint del servidor.",
+    "WhatsApp CRM PRO: bandeja de conversaciones con chat integrado en el header y acceso rapido.",
+    "Pagos pendientes: contraste corregido en el panel de cobros por verificar.",
+    "Asistente Kliko: ya no interrumpe ni responde cuando el texto no es una pregunta.",
+    "Se mantiene todo lo de 4.1.14: calculo exacto de margenes, factura SENIAT 80mm/58mm/Carta PDF/Forma Libre, QR WhatsApp y omnicanalidad."
   ],
-  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.14/KlikPOS-Enterprise-Setup-v4.1.14.exe",
+  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.15/KlikPOS-Enterprise-Setup-v4.1.15.exe",
   "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
-  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.14",
+  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.15",
   "mandatory": false
 }
