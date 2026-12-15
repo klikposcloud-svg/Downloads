@@ -1,18 +1,18 @@
 {
-  "version": "4.1.18",
-  "buildNumber": 177,
+  "version": "4.1.19",
+  "buildNumber": 178,
   "releaseDate": "2026-12-15",
-  "title": "KlikPOS Business 4.1.18 - Tipo de Precio por Producto y Clave en Modo Cajero",
+  "title": "KlikPOS Business 4.1.19 - Tipos de Precio en Inventario, Login de Cajeros y Cambio de Rol Estable",
   "notes": [
-    "Tipo de precio por producto: en el carrito (vista Clásica y Clean), en el Carrito Ampliado y en la ventana de cobro cada línea puede elegir su propia lista de precios (Normal, Precio 2, Divisas, Al Mayor, Preferencial) con tramos por cantidad, redondeo y moneda USD/Bs.",
-    "El selector general del ticket queda como lista base para las líneas en Automática; las líneas con tipo de precio propio lo conservan aunque cambie la lista del ticket, y los totales se recalculan al instante antes de cobrar.",
-    "Modo cajero protegido: cambiar el tipo de precio de un producto o la lista base del ticket exige clave de Administrador (PIN). El lápiz de precio manual sigue disponible por línea y manda sobre la lista.",
-    "Cada línea guarda en la venta la lista aplicada (listId, listName, listPrice, listCurrency, tasa BCV) para ticket, factura y reportes; se mantiene todo lo de 4.1.17 (variantes, catálogo web, imprentas TFHKA/CG, rediseño visual y bot AMR)."
+    "Inventario: nueva pestaña y botón Tipos de precio para crear y administrar los diferentes tipos de precio (listas) y cargar el precio de cada producto y variante sin salir del inventario; el menú lateral ahora se llama Tipos de precio. Se mantienen los selectores por producto en carrito y ventana de cobro de 4.1.18.",
+    "Acceso de cajeros corregido: los cajeros creados en Ajustes > Cajeros y Seguridad ahora pueden iniciar sesión con su PIN en la pantalla de acceso y también son reconocidos por las autorizaciones por PIN (apertura de turno, anulaciones y supervisión).",
+    "Cambio Administrador/Cajero corregido: el panel de Configuración ya no provoca el error de React #300 al alternar de rol desde el sidebar; el retorno restringido se evalúa después de todos los hooks.",
+    "Se mantiene todo lo de 4.1.18: tipo de precio individual por producto en el carrito y en la ventana de cobro, clave de Administrador en modo cajero, precio manual por línea y auditoría de lista en la venta."
   ],
-  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.18/KlikPOS-Enterprise-Setup-v4.1.18.exe",
+  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.19/KlikPOS-Enterprise-Setup-v4.1.19.exe",
   "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
-  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.18",
+  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.19",
   "mandatory": false
 }
