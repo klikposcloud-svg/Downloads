@@ -1,23 +1,18 @@
 {
-  "version": "4.1.17",
-  "buildNumber": 176,
+  "version": "4.1.18",
+  "buildNumber": 177,
   "releaseDate": "2026-12-15",
-  "title": "KlikPOS Business 4.1.17 - Precios, Variantes, Catálogo Web y Nueva Experiencia Visual",
+  "title": "KlikPOS Business 4.1.18 - Tipo de Precio por Producto y Clave en Modo Cajero",
   "notes": [
-    "Listas de precios múltiples (Normal, 2, Divisas, Al Mayor y Preferencial): tramos, redondeo, selector en el POS, lista por cliente y pantalla de administración en /dashboard/precios.",
-    "Variantes de producto con foto y unidad propias: publicación al catálogo web con selector de variantes y soporte en escritorio y móvil.",
-    "Factura digital con imprentas reales TFHKA y CG Imprenta Digital: configuración desde Ajustes > Imprenta Digital SENIAT, prueba de conexión, emisión y anulación, PDF oficial y editor de diseño con núcleo legal bloqueado.",
-    "Inventario: descripción del producto para la tienda web en todos los productos (físicos y digitales), cambio rápido de categoría en la fila, cambio masivo de categoría por selección y gestor de categorías. Se eliminó la limpieza automática de fondo de imágenes.",
-    "Mi Catálogo Web: opción Todos los productos y Seleccionar uno a uno con la selección guardada y reconstruida desde lo publicado; descripción visible en la tienda (clásico, Marketplace Pro y Bodega) y swatches de variantes.",
-    "Rediseño visual profesional: modal de inicio Cajero/Administrador, Carrito de Venta Ampliado, Pedidos de la tienda en tablero Kanban interactivo, ventana de Notas internas y WhatsApp del negocio con los colores del tema; calculadora Multi-Tasa con marco destacado y mejor contraste en temas oscuro y esmerilado.",
-    "Ventana de impresión: Escape cierra solo la vista de formato abierta (Forma Libre, Pasar a Factura, Factura Digital) y vuelve a Comprobantes de Venta; la salida completa ocurre al imprimir.",
-    "AMR y bot comercial: atención más natural y consultiva para cerrar ventas sin preguntas mecánicas de planes, pausa indefinida por conversación desde el panel y catálogo web con descripciones y selección persistente.",
-    "Se mantiene todo lo de 4.1.16: impresora fiscal configurable, licencias estables, auto-provision, WhatsApp CRM, pagos pendientes y asistente Kliko."
+    "Tipo de precio por producto: en el carrito (vista Clásica y Clean), en el Carrito Ampliado y en la ventana de cobro cada línea puede elegir su propia lista de precios (Normal, Precio 2, Divisas, Al Mayor, Preferencial) con tramos por cantidad, redondeo y moneda USD/Bs.",
+    "El selector general del ticket queda como lista base para las líneas en Automática; las líneas con tipo de precio propio lo conservan aunque cambie la lista del ticket, y los totales se recalculan al instante antes de cobrar.",
+    "Modo cajero protegido: cambiar el tipo de precio de un producto o la lista base del ticket exige clave de Administrador (PIN). El lápiz de precio manual sigue disponible por línea y manda sobre la lista.",
+    "Cada línea guarda en la venta la lista aplicada (listId, listName, listPrice, listCurrency, tasa BCV) para ticket, factura y reportes; se mantiene todo lo de 4.1.17 (variantes, catálogo web, imprentas TFHKA/CG, rediseño visual y bot AMR)."
   ],
-  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.17/KlikPOS-Enterprise-Setup-v4.1.17.exe",
+  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.18/KlikPOS-Enterprise-Setup-v4.1.18.exe",
   "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
-  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.17",
+  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.18",
   "mandatory": false
 }
