@@ -1,18 +1,19 @@
 {
-  "version": "4.1.20",
-  "buildNumber": 179,
-  "releaseDate": "2026-12-16",
-  "title": "KlikPOS Business 4.1.20 - Descuentos en Facturas IA, Corte Z sin Fondo Fijo y POS Mas Rapido",
+  "version": "4.1.21",
+  "buildNumber": 180,
+  "releaseDate": "2026-12-17",
+  "title": "KlikPOS Business 4.1.21 - Tipos de Precio Mas Faciles de Entender",
   "notes": [
-    "Facturas con Vision IA: detecta automaticamente el descuento global impreso en la factura (porcentaje o monto), lo aplica al costo de todos los renglones y recalcula IVA, total de factura y PVP sugerido. En la revision puedes corregir manualmente el porcentaje de descuento o quitarlo antes de confirmar; el descuento queda anotado en el Kardex y en los datos de la factura de compra.",
-    "Corte Z y turnos: el Corte Z cierra el turno actual y ya no abre un turno nuevo con fondo fijo de $50. El POS verifica el turno abierto antes de cobrar y al volver a la ventana; si no hay turno, pide abrir caja e ingresar el fondo real. Nueva tarjeta Abrir turno / Cierre de Caja en Ajustes > Logs y Cuadres. En movil el fondo inicial por defecto es 0.",
-    "Rendimiento POS: busqueda diferida y cacheada, catalogo por lotes de 60 con boton Mostrar mas productos, imagenes comprimidas a 600x600, contador de tickets rapido, verificacion de duplicados por referencia de pago en indice O(1) y sincronizacion LAN mas agil.",
-    "Se mantiene todo lo de 4.1.19: tipos de precio en Inventario, login de cajeros con PIN y cambio de rol estable."
+    "Tipos de precio redisenados: pantalla mas clara con selector de listas (Normal, Precio 2, Divisas, Al mayor, Preferencial), configuracion simple de moneda (Dolares o Bolivares), explicacion en lenguaje llano de como se cobra cada lista y ejemplo real con la tasa BCV del dia.",
+    "Descuento rapido: aplica un porcentaje de descuento (o recargo con numero negativo) sobre el precio normal de los productos visibles y guardalo en la lista seleccionada; la tabla muestra el equivalente en Bs y el ahorro o recargo frente al precio normal.",
+    "Tabla simplificada por producto: precio normal en USD y Bs, precio en la lista con boton USD/Bs por producto, tramos por cantidad en linea (sin ventanas emergentes), variantes y boton Quitar. La lista Precio normal remite a Inventario y ya no muestra una tabla vacia.",
+    "Correccion: las cinco listas de precios ya no se duplican en el primer arranque en desarrollo (proteccion contra siembra doble).",
+    "Se mantiene todo lo de 4.1.20: descuentos en Facturas con Vision IA, Corte Z sin fondo fijo y POS mas rapido."
   ],
-  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.20/KlikPOS-Enterprise-Setup-v4.1.20.exe",
+  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.21/KlikPOS-Enterprise-Setup-v4.1.21.exe",
   "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
-  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.20",
+  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.21",
   "mandatory": false
 }
