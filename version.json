@@ -1,19 +1,19 @@
 {
-  "version": "4.1.21",
-  "buildNumber": 180,
-  "releaseDate": "2026-12-17",
-  "title": "KlikPOS Business 4.1.21 - Tipos de Precio Mas Faciles de Entender",
+  "version": "4.1.22",
+  "buildNumber": 181,
+  "releaseDate": "2026-12-18",
+  "title": "KlikPOS Business 4.1.22 - Plantilla Menu Restaurante, Factura IA y POS Tactil",
   "notes": [
-    "Tipos de precio redisenados: pantalla mas clara con selector de listas (Normal, Precio 2, Divisas, Al mayor, Preferencial), configuracion simple de moneda (Dolares o Bolivares), explicacion en lenguaje llano de como se cobra cada lista y ejemplo real con la tasa BCV del dia.",
-    "Descuento rapido: aplica un porcentaje de descuento (o recargo con numero negativo) sobre el precio normal de los productos visibles y guardalo en la lista seleccionada; la tabla muestra el equivalente en Bs y el ahorro o recargo frente al precio normal.",
-    "Tabla simplificada por producto: precio normal en USD y Bs, precio en la lista con boton USD/Bs por producto, tramos por cantidad en linea (sin ventanas emergentes), variantes y boton Quitar. La lista Precio normal remite a Inventario y ya no muestra una tabla vacia.",
-    "Correccion: las cinco listas de precios ya no se duplican en el primer arranque en desarrollo (proteccion contra siembra doble).",
-    "Se mantiene todo lo de 4.1.20: descuentos en Facturas con Vision IA, Corte Z sin fondo fijo y POS mas rapido."
+    "Nueva plantilla web Menu Restaurante: carta digital por categorias con fotos, buscador, carrito con cantidades, delivery o retiro y pedido por WhatsApp usando el mismo QR de la tienda.",
+    "Catalogo web: selector de plantillas redisenado con miniaturas, boton Compartir QR con descarga PNG y enlace directo, y ajustes claros para Menu, Bodega y Marketplace.",
+    "Factura IA: los productos nuevos se resaltan y suben al inicio del inventario; los codigos se transcriben con mayor exactitud, son editables en la revision, muestran alertas si no coinciden y el vinculo por nombre exige coincidencia unica.",
+    "POS vista Tactil: se corrigio el traslape vertical de las tarjetas; cada producto queda separado en su propia fila con su altura minima de 205 px.",
+    "Se mantiene todo lo de 4.1.21: tipos de precio simplificados, descuentos con IA, Corte Z sin fondo fijo y mejoras de rendimiento."
   ],
-  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.21/KlikPOS-Enterprise-Setup-v4.1.21.exe",
+  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.22/KlikPOS-Enterprise-Setup-v4.1.22.exe",
   "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
-  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.21",
+  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.22",
   "mandatory": false
 }
