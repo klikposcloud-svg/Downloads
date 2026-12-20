@@ -1,19 +1,20 @@
 {
-  "version": "4.1.22",
-  "buildNumber": 181,
-  "releaseDate": "2026-12-18",
-  "title": "KlikPOS Business 4.1.22 - Plantilla Menu Restaurante, Factura IA y POS Tactil",
+  "version": "4.1.23",
+  "buildNumber": 182,
+  "releaseDate": "2026-12-19",
+  "title": "KlikPOS Business 4.1.23 - Rendimiento O(1), Cashea, Forma Libre, Mesas y Modulos Remotos",
   "notes": [
-    "Nueva plantilla web Menu Restaurante: carta digital por categorias con fotos, buscador, carrito con cantidades, delivery o retiro y pedido por WhatsApp usando el mismo QR de la tienda.",
-    "Catalogo web: selector de plantillas redisenado con miniaturas, boton Compartir QR con descarga PNG y enlace directo, y ajustes claros para Menu, Bodega y Marketplace.",
-    "Factura IA: los productos nuevos se resaltan y suben al inicio del inventario; los codigos se transcriben con mayor exactitud, son editables en la revision, muestran alertas si no coinciden y el vinculo por nombre exige coincidencia unica.",
-    "POS vista Tactil: se corrigio el traslape vertical de las tarjetas; cada producto queda separado en su propia fila con su altura minima de 205 px.",
-    "Se mantiene todo lo de 4.1.21: tipos de precio simplificados, descuentos con IA, Corte Z sin fondo fijo y mejoras de rendimiento."
+    "Matriz remota de funciones firmada con Ed25519 (FTM1): blindaje anti-manipulación para los módulos activables desde el servidor central.",
+    "Modal Convertir Ticket a Factura SENIAT: nueva opción Forma Libre con vista previa de alineación sin consumir correlativo hasta imprimir.",
+    "Método de pago Cashea (BNPL) con división automática inicial/cuotas y conciliación semanal separada de fiados.",
+    "Búsqueda de inventario indexada O(1) y renderizado incremental (80 filas) para catálogos de hasta 10.000 productos; limpieza estricta de # y símbolos en códigos.",
+    "Factura IA: extracción y edición de fecha de vencimiento de pago; auditoría global de duplicados (descripción, SKU, RIF, facturas e insumos).",
+    "Módulo de Mesas rediseñado (Zonas, Kanban, Plano interactivo) y nuevos módulos activables: Monitor Gerencial, Copilot IA, Servicios/Taller, Materia Prima BOM, Fletes Fase 1 y UI Multicajas."
   ],
-  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.22/KlikPOS-Enterprise-Setup-v4.1.22.exe",
+  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.23/KlikPOS-Enterprise-Setup-v4.1.23.exe",
   "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
-  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.22",
+  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.23",
   "mandatory": false
 }
