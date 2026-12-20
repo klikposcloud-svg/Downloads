@@ -1,20 +1,18 @@
 {
-  "version": "4.1.23",
-  "buildNumber": 182,
+  "version": "4.1.25",
+  "buildNumber": 184,
   "releaseDate": "2026-12-19",
-  "title": "KlikPOS Business 4.1.23 - Rendimiento O(1), Cashea, Forma Libre, Mesas y Modulos Remotos",
+  "title": "KlikPOS Business 4.1.25 - Add-ons Remotos por HWID (Ed25519) + Contabilidad PRO v2",
   "notes": [
-    "Matriz remota de funciones firmada con Ed25519 (FTM1): blindaje anti-manipulación para los módulos activables desde el servidor central.",
-    "Modal Convertir Ticket a Factura SENIAT: nueva opción Forma Libre con vista previa de alineación sin consumir correlativo hasta imprimir.",
-    "Método de pago Cashea (BNPL) con división automática inicial/cuotas y conciliación semanal separada de fiados.",
-    "Búsqueda de inventario indexada O(1) y renderizado incremental (80 filas) para catálogos de hasta 10.000 productos; limpieza estricta de # y símbolos en códigos.",
-    "Factura IA: extracción y edición de fecha de vencimiento de pago; auditoría global de duplicados (descripción, SKU, RIF, facturas e insumos).",
-    "Módulo de Mesas rediseñado (Zonas, Kanban, Plano interactivo) y nuevos módulos activables: Monitor Gerencial, Copilot IA, Servicios/Taller, Materia Prima BOM, Fletes Fase 1 y UI Multicajas."
+    "Add-ons a la medida por terminal (HWID): menú lateral y rutas protegidas conectadas a la matriz remota firmada con Ed25519 (FTM1) desde /features, sin alterar el plan global.",
+    "Contabilidad PRO v2: pre-contabilidad offline (IVA Débito/Crédito, IGTF, utilidad operativa), exportación CSV Excel y puente idempotente de sincronización hacia el Portal de Contadores.",
+    "Corrección de normalización de plan remoto (getRemotePlanKey) en Monitor Gerencial y Contabilidad PRO para validar licencias pro/lite/free/elite.",
+    "Incluye todas las mejoras de 4.1.23/4.1.24: Forma Libre, Cashea BNPL, búsqueda O(1), limpieza de # en códigos, Factura IA con vencimiento, auditoría de duplicados y Mesas interactivo."
   ],
-  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.23/KlikPOS-Enterprise-Setup-v4.1.23.exe",
+  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.25/KlikPOS-Enterprise-Setup-v4.1.25.exe",
   "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
-  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.23",
+  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.25",
   "mandatory": false
 }
