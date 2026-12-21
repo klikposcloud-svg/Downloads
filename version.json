@@ -1,18 +1,19 @@
 {
-  "version": "4.1.25",
-  "buildNumber": 184,
-  "releaseDate": "2026-12-19",
-  "title": "KlikPOS Business 4.1.25 - Add-ons Remotos por HWID (Ed25519) + Contabilidad PRO v2",
+  "version": "4.1.27",
+  "buildNumber": 186,
+  "releaseDate": "2026-12-21",
+  "title": "KlikPOS Business 4.1.27 - Optimizacion Profunda de Rendimiento y Memoria",
   "notes": [
-    "Add-ons a la medida por terminal (HWID): menú lateral y rutas protegidas conectadas a la matriz remota firmada con Ed25519 (FTM1) desde /features, sin alterar el plan global.",
-    "Contabilidad PRO v2: pre-contabilidad offline (IVA Débito/Crédito, IGTF, utilidad operativa), exportación CSV Excel y puente idempotente de sincronización hacia el Portal de Contadores.",
-    "Corrección de normalización de plan remoto (getRemotePlanKey) en Monitor Gerencial y Contabilidad PRO para validar licencias pro/lite/free/elite.",
-    "Incluye todas las mejoras de 4.1.23/4.1.24: Forma Libre, Cashea BNPL, búsqueda O(1), limpieza de # en códigos, Factura IA con vencimiento, auditoría de duplicados y Mesas interactivo."
+    "PosCleanView paginado (60 productos + Mostrar mas) y busqueda diferida (useDeferredValue) para mantener el POS fluido con catalogos grandes.",
+    "LanSalesReceiver y espejo-catalogo ya no serializan imagenes base64 en los latidos en segundo plano; se omite el envio cuando no hay cambios o la pestana esta oculta.",
+    "OwnerNotifications ya no escanea toda la BD en cada Alt+Tab; Ventas pasa de polling 5s a 30s pausado en segundo plano.",
+    "InventoryProWorkspace con calculos en useMemo y guarda de idempotencia en trial-manager para evitar timers duplicados.",
+    "Incluye todo lo de 4.1.26: tarjetas S/M/L, inventario ordenable (nombre/rubro/codigo) y nueva matriz Free/Lite/PRO con cupos IA 10/50/200."
   ],
-  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.25/KlikPOS-Enterprise-Setup-v4.1.25.exe",
+  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.27/KlikPOS-Enterprise-Setup-v4.1.27.exe",
   "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
-  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.25",
+  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.27",
   "mandatory": false
 }
