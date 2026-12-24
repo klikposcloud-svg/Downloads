@@ -1,19 +1,21 @@
 {
-  "version": "4.1.27",
-  "buildNumber": 186,
-  "releaseDate": "2026-12-21",
-  "title": "KlikPOS Business 4.1.27 - Optimizacion Profunda de Rendimiento y Memoria",
+  "version": "4.1.35",
+  "buildNumber": 194,
+  "releaseDate": "2026-12-24",
+  "title": "KlikPOS Business 4.1.35 - Rendimiento + UI Pro + Graficos AMR",
   "notes": [
-    "PosCleanView paginado (60 productos + Mostrar mas) y busqueda diferida (useDeferredValue) para mantener el POS fluido con catalogos grandes.",
-    "LanSalesReceiver y espejo-catalogo ya no serializan imagenes base64 en los latidos en segundo plano; se omite el envio cuando no hay cambios o la pestana esta oculta.",
-    "OwnerNotifications ya no escanea toda la BD en cada Alt+Tab; Ventas pasa de polling 5s a 30s pausado en segundo plano.",
-    "InventoryProWorkspace con calculos en useMemo y guarda de idempotencia en trial-manager para evitar timers duplicados.",
-    "Incluye todo lo de 4.1.26: tarjetas S/M/L, inventario ordenable (nombre/rubro/codigo) y nueva matriz Free/Lite/PRO con cupos IA 10/50/200."
+    "Menu lateral reordenable: boton de configuracion, arrastrar/soltar o flechas; el orden se guarda por terminal.",
+    "Rendimiento y ahorro de datos: menos llamadas a Firestore y AMR (RemoteSalesSync cada 5 min sin foco, WhatsApp 60/30 s, avisos de pedidos 60 s, respaldo 6 h solo con cambios, sync nube diferido, BCV 6 h, sin listeners Firestore innecesarios).",
+    "Monitor Gerencial redisenado: periodos Hoy/Ayer/7 dias/Este mes con dia local, comparativo, top productos, metodos de pago, cajeros, stock critico, auditoria y exportacion CSV.",
+    "Servicios & Taller: Kanban de 7 columnas con drag & drop, vista Lista, filtro de atrasadas, panel de detalle con linea de tiempo, checklist, presupuesto, garantia y diagnostico tecnico.",
+    "Tableros Kanban: Fletes con drag & drop y COD por columna; Mesas con resumen de ocupacion y urgencia; KDS con cabecera ejecutiva y iconos diferenciados (Mesas: sillon, KDS: campana de servicio).",
+    "Graficos estilo AMR (Foldstate) en Finanzas & P&L (P&L Flow) y Monitor Gerencial: controles Dots / Ridgeline / Bars + Replay, tema claro/oscuro.",
+    "Incluye 4.1.34: Mesas & Salon visible en el menu publico y sincronizacion inversa Mesas <-> comandas de Mesero (PWA meseros.klikpos.store/<codigo>), omitiendo comandas ya entregadas."
   ],
-  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.27/KlikPOS-Enterprise-Setup-v4.1.27.exe",
+  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.35/KlikPOS-Enterprise-Setup-v4.1.35.exe",
   "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
-  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.27",
+  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.35",
   "mandatory": false
 }
