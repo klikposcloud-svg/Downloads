@@ -1,20 +1,19 @@
 {
-  "version": "4.1.36",
-  "buildNumber": 195,
-  "releaseDate": "2026-12-24",
-  "title": "KlikPOS Business 4.1.36 - Estilo Pro Limpio + Contraste y Ajustes UI",
+  "version": "4.1.37",
+  "buildNumber": 196,
+  "releaseDate": "2026-12-26",
+  "title": "KlikPOS Business 4.1.37 - Recetas BOM Pro, Servicios, Contabilidad AMR y WhatsApp Plantillas",
   "notes": [
-    "Estilo visual profesional limpio: cabeceras de Monitor Gerencial, Servicios & Taller y Cocina KDS en tarjetas blancas sobrias, sin degradados ni brillos verdes, con botones en azul pizarra y texto de alto contraste.",
-    "Finanzas & P&L (P&L Flow) y grafica de Monitor: acento azul profesional en el grafico AMR y barra de detalle clara integrada de alto contraste (16.1:1 / 6.6:1) que reemplaza al cuadro oscuro flotante que tapaba las barras.",
-    "Configuracion > Actualizaciones: corregidos los cortes horizontales; titulo y botones (Refresco Rapido PWA / Buscar Actualizaciones Ahora) se ven completos y hacen salto de linea; iconos y botones en estilo limpio.",
-    "POS vista Clean: categorias en fila superior a ancho completo con desplazamiento horizontal y selector de codigo + estilos (Clean, Cuadrado, Lista, Tactil, Gourmet) en segunda fila con salto de linea, sin montarse ni recortarse.",
-    "Fondo slate-50 estandar restaurado (#f8fafc) para tarjetas limpias y consistentes en modo claro.",
-    "Incluye todo lo de 4.1.35: menu lateral reordenable, optimizaciones de rendimiento, Monitor Gerencial, Servicios & Taller, Kanban Fletes/Mesas/KDS, iconos diferenciados y graficos estilo AMR; y 4.1.34 (Mesas visible + sincronizacion Mesero)."
+    "Recetas & Produccion (BOM): enlace a productos del POS, conversion de unidad de compra a receta, compra rapida con costo promedio ponderado, simulador de margen en vivo con grafico AmrBarChart, sub-recetas anidadas, merma real vs. teorica y lista de compras automatica.",
+    "Servicios & Taller: repuestos vinculados al inventario real con descuento automatico e idempotente al pasar a En reparacion o Entregado, mas filtro y carga activa por tecnico.",
+    "Contabilidad PRO: nuevos graficos interactivos estilo AMR (AmrBarChart y AmrDonutChart) con distribucion del periodo y margen operativo.",
+    "WhatsApp CRM: nueva pestana Automatizacion & Plantillas con variables dinamicas, destino de redireccion configurable, palabras clave y vista previa en vivo tipo WhatsApp.",
+    "Arranque limpio: eliminada la filtracion visual del dashboard detras del SplashScreen antes de mostrar la pantalla de credenciales."
   ],
-  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.36/KlikPOS-Enterprise-Setup-v4.1.36.exe",
+  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.37/KlikPOS-Enterprise-Setup-v4.1.37.exe",
   "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
-  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.36",
+  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.37",
   "mandatory": false
 }
