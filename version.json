@@ -1,19 +1,17 @@
 {
-  "version": "4.1.37",
-  "buildNumber": 196,
+  "version": "4.1.38",
+  "buildNumber": 197,
   "releaseDate": "2026-12-26",
-  "title": "KlikPOS Business 4.1.37 - Recetas BOM Pro, Servicios, Contabilidad AMR y WhatsApp Plantillas",
+  "title": "KlikPOS Business 4.1.38 - Limpieza remota de aviso de reloj",
   "notes": [
-    "Recetas & Produccion (BOM): enlace a productos del POS, conversion de unidad de compra a receta, compra rapida con costo promedio ponderado, simulador de margen en vivo con grafico AmrBarChart, sub-recetas anidadas, merma real vs. teorica y lista de compras automatica.",
-    "Servicios & Taller: repuestos vinculados al inventario real con descuento automatico e idempotente al pasar a En reparacion o Entregado, mas filtro y carga activa por tecnico.",
-    "Contabilidad PRO: nuevos graficos interactivos estilo AMR (AmrBarChart y AmrDonutChart) con distribucion del periodo y margen operativo.",
-    "WhatsApp CRM: nueva pestana Automatizacion & Plantillas con variables dinamicas, destino de redireccion configurable, palabras clave y vista previa en vivo tipo WhatsApp.",
-    "Arranque limpio: eliminada la filtracion visual del dashboard detras del SplashScreen antes de mostrar la pantalla de credenciales."
+    "Soporte para limpieza remota automatica del aviso local de cambio de reloj (clearClockTamper / clearClockTamperAt) desde la plataforma central de licencias, sin necesidad de consola ni marcadores en la PC del cliente.",
+    "Se ejecuta una sola vez por orden de soporte y re-ancla el reloj monotonico a la hora del servidor.",
+    "Incluye todo lo de 4.1.37: Recetas BOM Pro, Servicios & Taller con repuestos de inventario, Contabilidad con graficos AMR, WhatsApp Automatizacion & Plantillas y arranque limpio sin destello."
   ],
-  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.37/KlikPOS-Enterprise-Setup-v4.1.37.exe",
+  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.38/KlikPOS-Enterprise-Setup-v4.1.38.exe",
   "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
-  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.37",
+  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.38",
   "mandatory": false
 }
