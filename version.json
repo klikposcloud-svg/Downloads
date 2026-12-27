@@ -1,5 +1,5 @@
 {
-  "version": "4.1.38",
+  "version": "4.1.41",
   "buildNumber": 197,
   "releaseDate": "2026-12-26",
   "title": "KlikPOS Business 4.1.38 - Limpieza remota de aviso de reloj",
@@ -8,10 +8,10 @@
     "Se ejecuta una sola vez por orden de soporte y re-ancla el reloj monotonico a la hora del servidor.",
     "Incluye todo lo de 4.1.37: Recetas BOM Pro, Servicios & Taller con repuestos de inventario, Contabilidad con graficos AMR, WhatsApp Automatizacion & Plantillas y arranque limpio sin destello."
   ],
-  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.38/KlikPOS-Enterprise-Setup-v4.1.38.exe",
+  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.41/KlikPOS-Enterprise-Setup-v4.1.41.exe",
   "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
   "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
-  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.38",
+  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.41",
   "mandatory": false
 }
