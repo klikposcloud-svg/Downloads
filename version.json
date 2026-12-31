@@ -1,18 +1,20 @@
 {
-  "version": "4.1.45",
-  "buildNumber": 201,
-  "releaseDate": "2026-12-28",
-  "title": "KlikPOS Business 4.1.45 - Deduccion Automatica por Receta, Espejo LAN Mesas y Panel Flexible",
-  "notes": [
-    "Deduccion automatica de insumos/ingredientes de Materia Prima por RecetaBOM al facturar platos en Caja POS.",
-    "Espejo LAN de Mesas y Comandas abiertas (/api/lan/mesas) sincronizado con KlikPOS Movil para contingencia ante apagones.",
-    "Panel de cobro redimensionable con divisor arrastrable (Full y Clean), controles de Precios/Descuentos en Cajeros y Seguridad, interruptor de Carrusel POS y selector Iconify online.",
-    "Iconos exclusivos sin marco en Mesas & Salon y Meseros, y Relay Dual de Pago Movil (LAN + api.klikpos.store)."
-  ],
-  "windowsUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.45/KlikPOS-Enterprise-Setup-v4.1.45.exe",
-  "androidUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
-  "apkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
-  "fallbackApkUrl": "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
-  "changelogUrl": "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.45",
-  "mandatory": false
+    "buildNumber":  201,
+    "releaseDate":  "2026-12-28",
+    "title":  "KlikPOS Business 4.1.45 - Deduccion Automatica por Receta, Espejo LAN Mesas y Panel Flexible",
+    "notes":  [
+                  "Deduccion automatica de insumos/ingredientes de Materia Prima por RecetaBOM al facturar platos en Caja POS.",
+                  "Espejo LAN de Mesas y Comandas abiertas (/api/lan/mesas) sincronizado con KlikPOS Movil para contingencia ante apagones.",
+                  "Panel de cobro redimensionable con divisor arrastrable (Full y Clean), controles de Precios/Descuentos en Cajeros y Seguridad, interruptor de Carrusel POS y selector Iconify online.",
+                  "Iconos exclusivos sin marco en Mesas \u0026 Salon y Meseros, y Relay Dual de Pago Movil (LAN + api.klikpos.store)."
+              ],
+    "androidUrl":  "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
+    "apkUrl":  "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
+    "fallbackApkUrl":  "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.08/Kliko_App_Mobile_v1.0.apk",
+    "changelogUrl":  "https://github.com/klikposcloud-svg/Downloads/releases/tag/v4.1.45",
+    "mandatory":  false,
+    "version":  "4.1.46",
+    "windowsUrl":  "https://github.com/klikposcloud-svg/Downloads/releases/download/v4.1.46/KlikPOS-Enterprise-Setup-v4.1.46.exe",
+    "sha256":  "D15E049730A496EFADD4A47976402C83EC30E161004165FDFE7CF47EBA348BBC",
+    "updatedAt":  "2026-12-31T20:03:06.7743517Z"
 }
